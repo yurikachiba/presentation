@@ -1,0 +1,9 @@
+{
+  "name": "presentation-plugin",
+  "description": "記事からプレゼンテーションHTMLを生成し、PowerPointに変換",
+  "version": "1.0.0",
+  "author": {
+    "name": "DreamCareer"
+  },
+  "skills": "./skills/"
+}

@@ -1,0 +1,13 @@
+# 生成されたファイル
+output.html
+output.pptx
+*.pptx
+*.html
+
+# 仮想環境
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
